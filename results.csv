@@ -1,0 +1,31 @@
+Dataset,Algorithm,Vertices,Edges,Time(ms),DFS_Visits,Edge_Traversals,Queue_Pops,Queue_Pushes,Relaxations
+tasks.json,SCC (Tarjan),8,7,0,119,8,7,0,0,0
+tasks.json,Topological Sort (Kahn),6,4,0,046,0,4,6,6,0
+tasks.json,DAG Shortest Path,6,4,0,066,0,1,0,0,1
+data/graph_small_1_dag.json,SCC (Tarjan),6,5,0,020,6,5,0,0,0
+data/graph_small_1_dag.json,Topological Sort (Kahn),6,5,0,017,0,5,6,6,0
+data/graph_small_1_dag.json,DAG Shortest Path,6,5,0,040,0,5,0,0,5
+data/graph_small_2_cycle.json,SCC (Tarjan),8,8,0,034,8,8,0,0,0
+data/graph_small_2_cycle.json,Topological Sort (Kahn),4,3,0,017,0,3,4,4,0
+data/graph_small_2_cycle.json,DAG Shortest Path,4,3,0,029,0,3,0,0,3
+data/graph_small_3_mixed.json,SCC (Tarjan),10,11,0,023,10,11,0,0,0
+data/graph_small_3_mixed.json,Topological Sort (Kahn),7,6,0,017,0,6,7,7,0
+data/graph_small_3_mixed.json,DAG Shortest Path,7,6,0,034,0,4,0,0,4
+data/graph_medium_1_dag.json,SCC (Tarjan),15,20,0,041,15,20,0,0,0
+data/graph_medium_1_dag.json,Topological Sort (Kahn),15,20,0,041,0,20,15,15,0
+data/graph_medium_1_dag.json,DAG Shortest Path,15,20,5,323,0,12,0,0,11
+data/graph_medium_2_sccs.json,SCC (Tarjan),18,20,0,047,18,20,0,0,0
+data/graph_medium_2_sccs.json,Topological Sort (Kahn),12,11,0,039,0,11,12,12,0
+data/graph_medium_2_sccs.json,DAG Shortest Path,12,11,0,058,0,7,0,0,7
+data/graph_medium_3_dense.json,SCC (Tarjan),20,46,0,093,20,46,0,0,0
+data/graph_medium_3_dense.json,Topological Sort (Kahn),15,22,0,043,0,22,15,15,0
+data/graph_medium_3_dense.json,DAG Shortest Path,15,22,0,152,0,22,0,0,16
+data/graph_large_1_dag.json,SCC (Tarjan),30,57,0,070,30,57,0,0,0
+data/graph_large_1_dag.json,Topological Sort (Kahn),30,57,0,107,0,57,30,30,0
+data/graph_large_1_dag.json,DAG Shortest Path,30,57,0,210,0,54,0,0,36
+data/graph_large_2_sccs.json,SCC (Tarjan),40,48,0,092,40,48,0,0,0
+data/graph_large_2_sccs.json,Topological Sort (Kahn),30,34,0,070,0,34,30,30,0
+data/graph_large_2_sccs.json,DAG Shortest Path,30,34,0,102,0,34,0,0,29
+data/graph_large_3_perf.json,SCC (Tarjan),50,64,0,067,50,64,0,0,0
+data/graph_large_3_perf.json,Topological Sort (Kahn),3,2,0,015,0,2,3,3,0
+data/graph_large_3_perf.json,DAG Shortest Path,3,2,0,024,0,2,0,0,2

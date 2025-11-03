@@ -1,0 +1,48 @@
+{
+  "vertices" : [ {
+    "id" : 0,
+    "name" : "Task0",
+    "weight" : 1
+  }, {
+    "id" : 1,
+    "name" : "Task1",
+    "weight" : 1
+  }, {
+    "id" : 2,
+    "name" : "Task2",
+    "weight" : 1
+  }, {
+    "id" : 3,
+    "name" : "Task3",
+    "weight" : 1
+  }, {
+    "id" : 4,
+    "name" : "Task4",
+    "weight" : 1
+  }, {
+    "id" : 5,
+    "name" : "Task5",
+    "weight" : 1
+  } ],
+  "edges" : [ {
+    "from" : 0,
+    "to" : 1,
+    "weight" : 2
+  }, {
+    "from" : 0,
+    "to" : 3,
+    "weight" : 1
+  }, {
+    "from" : 1,
+    "to" : 2,
+    "weight" : 3
+  }, {
+    "from" : 3,
+    "to" : 4,
+    "weight" : 2
+  }, {
+    "from" : 4,
+    "to" : 5,
+    "weight" : 1
+  } ]
+}
